@@ -1,0 +1,11 @@
+es_v9
+es_research
+es_tune
+audit/es_v9_audit
+audit/count_hard_primes
+*.pid
+*.bak.csv
+*.o
+.DS_Store
+__pycache__/
+bench_*.txt

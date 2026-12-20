@@ -1,0 +1,4 @@
+threads=20 -> [v9/bench] [1000000000000000, 1005000000000000] | threads=20 | prep=62ms | run=2.39s | 2093.87 B/s | mr=752661 primes=236622 (S2=2760, >128b=869, max_dig=57, max_dx=15) FAILS=0
+threads=22 -> [v9/bench] [1000000000000000, 1005000000000000] | threads=22 | prep=54ms | run=2.31s | 2164.56 B/s | mr=752661 primes=236622 (S2=2760, >128b=869, max_dig=57, max_dx=15) FAILS=0
+threads=20 -> [v9/bench] [1000000000000000, 1005000000000000] | threads=20 | prep=49ms | run=2.39s | 2088.84 B/s | mr=752661 primes=236622 (S2=2760, >128b=869, max_dig=57, max_dx=15) FAILS=0
+threads=22 -> [v9/bench] [1000000000000000, 1005000000000000] | threads=22 | prep=52ms | run=2.33s | 2145.43 B/s | mr=752661 primes=236622 (S2=2760, >128b=869, max_dig=57, max_dx=15) FAILS=0
