@@ -1,0 +1,4 @@
+v9 Q_SIEVE=29 Q_FILT=350 -> [v9/tune] [500000000000000, 505000000000000] | threads=20 | prep=51ms | run=2.69s | 1855.46 B/s | mr=1583018 primes=487667 (S2=3754, >128b=1002, max_dig=56, max_dx=14) FAILS=0
+v9 Q_SIEVE=31 Q_FILT=400 -> [v9/tune] [500000000000000, 505000000000000] | threads=20 | prep=63ms | run=2.45s | 2043.79 B/s | mr=1069351 primes=335712 (S2=3285, >128b=880, max_dig=56, max_dx=14) FAILS=0
+v9 Q_SIEVE=37 Q_FILT=450 -> [v9/tune] [500000000000000, 505000000000000] | threads=20 | prep=49ms | run=2.39s | 2088.59 B/s | mr=755546 primes=241341 (S2=2954, >128b=794, max_dig=56, max_dx=14) FAILS=0
+v9 Q_SIEVE=41 Q_FILT=500 -> [v9/tune] [500000000000000, 505000000000000] | threads=20 | prep=51ms | run=2.42s | 2063.66 B/s | mr=553450 primes=179046 (S2=2599, >128b=699, max_dig=56, max_dx=13) FAILS=0

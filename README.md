@@ -13,8 +13,10 @@ No finite computation can prove this. What computation can do is confirm that **
 | Range | Engine | Result |
 |---|---|---|
 | [2, 10¹⁵] | v8 (mod 840) **and** v9 (mod 2520), two independent runs | 0 failures |
-| [10¹⁵, 10¹⁶] | v9 | 0 failures (90 shards, [`data/results_1QT_to_10QT.csv`](data/results_1QT_to_10QT.csv)) |
-| [10¹⁶, 10¹⁷] | v9 | see [`docs/RESULTS.md`](docs/RESULTS.md) for the latest merged bound |
+| [10¹⁵, 10¹⁶] | v9 | 0 failures (90 shards) |
+| [10¹⁶, 10¹⁷] | v9 | 0 failures (180 shards) |
+
+**Every n in [2, 10¹⁷] is verified**: 290 v9 shards tile the range with no gap or overlap, 0 failures, about 14.9 hours of compute on one 24-thread server. Details and per-run tables: [`docs/RESULTS.md`](docs/RESULTS.md).
 
 ### Where this sits in the literature
 
@@ -24,7 +26,7 @@ No finite computation can prove this. What computation can do is confirm that **
 | 10¹⁷ | S. E. Salez, 2014, [arXiv:1406.6307](https://arxiv.org/abs/1406.6307) |
 | **10¹⁸** (current record) | S. Mihnea & B. C. Dumitru, Aug 2025, [arXiv:2509.00128](https://arxiv.org/abs/2509.00128) |
 
-**This work is an independent replication**, with separately written code, of the bounds up to 10¹⁷. It is **not** a new record. We publish it because:
+**This work is an independent replication**, with separately written code, of Salez's bound of 10¹⁷. It is **not** a new record. We publish it because:
 
 - the engine is fast (≈ 1.9 × 10¹² integers/s on one 24-thread server) and fully reproducible;
 - it ships with an **independent audit** (exact GMP re-checks, an independent prime sieve and a mutation test) that anyone can rerun;

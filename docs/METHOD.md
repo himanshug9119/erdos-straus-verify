@@ -96,5 +96,5 @@ We have not compared source code with either paper, so we make no claim about wh
 Notes from reading the code, for anyone extending past 10¹⁸:
 
 - Candidates are 64-bit. Expressions such as `4*x − p`, the candidate index `base + k·2520 + c`, and `p + rk` need review as n approaches 2⁶⁴ ≈ 1.8 × 10¹⁹.
-- The largest z observed grows by about 4 digits per decade of p (57 digits at 10¹⁵, 61 at 10¹⁶, 70 in a 1.5 × 10¹⁸ window). That projects to the mid-70s near 10¹⁹, close to the 77-digit `u256` limit. Stage-2 overflows fail loudly (see §4) rather than passing.
-- Stage 2 gives up after dx = 50,000. The largest dx seen up to 10¹⁶ is 33.
+- The largest z observed grows by about 4 digits per decade of p (57 digits up to 10¹⁵, 61 up to 10¹⁶, 65 up to 10¹⁷, 70 in a 1.5 × 10¹⁸ window). That projects to the mid-70s near 10¹⁹, close to the 77-digit `u256` limit. Stage-2 overflows fail loudly (see §4) rather than passing.
+- Stage 2 gives up after dx = 50,000. The largest dx seen up to 10¹⁷ is 33.

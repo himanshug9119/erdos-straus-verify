@@ -1,3 +1,4 @@
+nohup: ignoring input
 Total shards: 40 | Already done: 0 | Remaining: 40
 [1/40] s0000 [2..25,000,000,000,000] | 13.623s | 1835.08 B/s | primes=2501581 S2=19531 max_dig=51 max_dx=27 | audit=OK | ETA=8.9m
 [2/40] s0001 [25,000,000,000,001..50,000,000,000,000] | 15.442s | 1618.96 B/s | primes=2397647 S2=18912 max_dig=52 max_dx=22 | audit=OK | ETA=9.2m
